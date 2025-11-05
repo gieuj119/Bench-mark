@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>GPU Test (Mobile Optimized)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gpuCanvas"></canvas>
+  <div class="ui">
+    <button id="startBtn">▶ 시작</button>
+    <p id="fps">FPS: --</p>
+    <label class="label">해상도:
+      <select id="resSelect">
+        <option value="low">Low (320×320)</option>
+        <option value="med" selected>Medium (480×480)</option>
+        <option value="high">High (640×640)</option>
+      </select>
+    </label>
+    <label class="label">부하:
+      <input id="load" type="range" min="0" max="3" value="1">
+    </label>
+  </div>
+  <script src="shader.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
